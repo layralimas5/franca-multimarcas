@@ -24,3 +24,7 @@ node_modules/
 # Drop zone do usuário (só o README vai versionado)
 dados/*
 !dados/README.md
+
+# Arquivos internos de operação (não vão pro repo público)
+_memoria/
+.claude/

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Produto — França Multimarcas</title>
+  <meta name="description" content="França Multimarcas — Loja de roupas masculinas em Cariacica/ES." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="scrolled" aria-label="Navegação principal">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="França Multimarcas">
+        <span class="logo-a">FRANÇA</span>
+        <span class="logo-b">MULTIMARCAS</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#colecao">Coleção</a></li>
+        <li><a href="index.html#sobre">Sobre</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="#" id="nav-cart" class="nav-cart" aria-label="Ver carrinho">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span id="cart-count" class="cart-count" hidden>0</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <ul role="list">
+      <li><a href="index.html#colecao">Coleção</a></li>
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#contato">Contato</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== BREADCRUMB ========== -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="index.html">← Voltar para a coleção</a>
+    </div>
+  </div>
+
+  <!-- ========== PRODUTO DETALHE ========== -->
+  <section id="produto-detalhe">
+    <div class="container">
+      <div class="produto-grid">
+
+        <!-- Galeria de imagens -->
+        <div class="produto-galeria">
+          <div class="galeria-principal">
+            <img id="p-img-main" src="" alt="" />
+          </div>
+          <div id="p-thumbs" class="galeria-thumbs">
+            <!-- Populado via JS -->
+          </div>
+        </div>
+
+        <!-- Informações -->
+        <div class="produto-info">
+          <span id="p-cat" class="cat-badge-lg"></span>
+          <h1 id="p-nome"></h1>
+          <p id="p-cor" class="p-cor"></p>
+
+          <p id="p-desc" class="p-desc"></p>
+
+          <div id="p-detalhes" class="p-detalhes">
+            <!-- Populado via JS -->
+          </div>
+
+          <div class="p-tamanhos">
+            <p class="p-label">Tamanho</p>
+            <div id="p-sizes" class="sizes-grid">
+              <!-- Populado via JS -->
+            </div>
+          </div>
+
+          <div class="p-quantidade">
+            <p class="p-label">Quantidade</p>
+            <div class="qty-control">
+              <button class="qty-btn" id="qty-minus" aria-label="Diminuir quantidade">−</button>
+              <span id="qty-value" class="qty-value">1</span>
+              <button class="qty-btn" id="qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+
+          <div class="p-cta">
+            <button id="btn-cart" class="btn btn-red">
+              Adicionar ao carrinho
+            </button>
+            <a id="p-whatsapp" href="#" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+              Comprar via WhatsApp
+            </a>
+            <p class="p-cta-hint">Entrega ou retirada · Atendimento via WhatsApp e Direct</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AVALIAÇÕES ========== -->
+  <section id="avaliacoes">
+    <div class="container">
+      <div class="avaliacoes-topo">
+        <h2>Avaliações dos <em>clientes</em></h2>
+        <div id="av-resumo" class="av-resumo">
+          <!-- Populado via JS -->
+        </div>
+      </div>
+      <div id="avaliacoes-lista" class="avaliacoes-lista">
+        <!-- Populado via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VOCÊ TAMBÉM PODE GOSTAR ========== -->
+  <section id="relacionados">
+    <div class="container">
+      <h2>Você também pode <em>gostar</em></h2>
+      <div id="relacionados-grid" class="gallery-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <!-- Populado via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-logo footer-logo" aria-label="França Multimarcas">
+          <span class="logo-a">FRANÇA</span>
+          <span class="logo-b">MULTIMARCAS</span>
+        </a>
+        <p class="footer-tagline">A elegância começa na escolha.</p>
+        <nav class="footer-nav" aria-label="Rodapé">
+          <a href="index.html#colecao">Coleção</a>
+          <a href="index.html#sobre">Sobre</a>
+          <a href="index.html#contato">Contato</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 França Multimarcas · Todos os direitos reservados</p>
+        <p>Cariacica · Espírito Santo</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast carrinho -->
+  <div id="cart-toast" class="cart-toast" role="status" aria-live="polite">
+    <span class="toast-check">✓</span>
+    Adicionado ao carrinho!
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

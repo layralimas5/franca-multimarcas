@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>França Multimarcas — A elegância começa na escolha</title>
+  <meta name="description" content="França Multimarcas — Loja de roupas masculinas em Cariacica/ES. Casual, Social e Esporte. Marcas premium com atendimento exclusivo." />
+  <meta name="keywords" content="roupas masculinas cariacica, loja de roupas es, lacoste cariacica, moda masculina espirito santo" />
+  <meta property="og:title" content="França Multimarcas" />
+  <meta property="og:description" content="A elegância começa na escolha." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" aria-label="Navegação principal">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="França Multimarcas">
+        <span class="logo-a">FRANÇA</span>
+        <span class="logo-b">MULTIMARCAS</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#colecao">Coleção</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#colecao">Coleção</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <!-- Slideshow background -->
+    <div class="hero-slides" aria-hidden="true">
+      <div class="slide active" style="background-image: url('fotos/01.png')"></div>
+      <div class="slide" style="background-image: url('fotos/02.png')"></div>
+      <div class="slide" style="background-image: url('fotos/03.png')"></div>
+      <div class="slide" style="background-image: url('fotos/04.png')"></div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">
+        <span class="ht-a">FRANÇA</span>
+        <span class="ht-b">MULTIMARCAS</span>
+      </h1>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="hero-tagline">A elegância começa na escolha.</p>
+      <div class="hero-ctas">
+        <a href="#colecao" class="btn btn-red">Ver Coleção</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Role</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-inner">
+      <div class="marquee-track">
+        <span>CASUAL</span><span class="mx">·</span>
+        <span>SOCIAL</span><span class="mx">·</span>
+        <span>ESPORTE</span><span class="mx">·</span>
+        <span>LACOSTE</span><span class="mx">·</span>
+        <span>ADIDAS</span><span class="mx">·</span>
+        <span>QUALIDADE</span><span class="mx">·</span>
+        <span>ELEGÂNCIA</span><span class="mx">·</span>
+        <span>ESTILO</span><span class="mx">·</span>
+        <span>MARCAS ORIGINAIS</span><span class="mx">·</span>
+        <span>CARIACICA / ES</span><span class="mx">·</span>
+      </div>
+      <div class="marquee-track" aria-hidden="true">
+        <span>CASUAL</span><span class="mx">·</span>
+        <span>SOCIAL</span><span class="mx">·</span>
+        <span>ESPORTE</span><span class="mx">·</span>
+        <span>LACOSTE</span><span class="mx">·</span>
+        <span>ADIDAS</span><span class="mx">·</span>
+        <span>QUALIDADE</span><span class="mx">·</span>
+        <span>ELEGÂNCIA</span><span class="mx">·</span>
+        <span>ESTILO</span><span class="mx">·</span>
+        <span>MARCAS ORIGINAIS</span><span class="mx">·</span>
+        <span>CARIACICA / ES</span><span class="mx">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== CATEGORIAS ========== -->
+  <section id="categorias">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="reveal">Nossas <em>Categorias</em></h2>
+        <p class="reveal">Do casual ao esporte — tudo com o padrão França.</p>
+      </div>
+
+      <div class="cats-grid">
+        <div class="cat-card reveal">
+          <div class="cat-num">01</div>
+          <h3>Casual</h3>
+          <p>Conjuntos e peças para o dia a dia com conforto e estilo de sobra.</p>
+        </div>
+        <div class="cat-card cat-featured reveal">
+          <div class="cat-num">02</div>
+          <h3>Social</h3>
+          <p>Visual refinado para quem não abre mão da elegância em nenhuma ocasião.</p>
+        </div>
+        <div class="cat-card reveal">
+          <div class="cat-num">03</div>
+          <h3>Esporte</h3>
+          <p>Camisas, conjuntos e itens esportivos das melhores marcas do mercado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COLEÇÃO / GALERIA ========== -->
+  <section id="colecao">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="reveal">Nova <em>Coleção</em></h2>
+        <p class="reveal">Marcas premium. Preço que cabe no bolso.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <a href="produto.html?id=01" class="gallery-item reveal" style="--d: 0s">
+          <div class="gallery-img">
+            <img src="fotos/01.png" alt="Conjunto Lacoste Azul e Branco" loading="lazy" />
+            <div class="gallery-hover"><span>Ver detalhes →</span></div>
+          </div>
+          <div class="gallery-info">
+            <span class="cat-badge">Esporte</span>
+            <h4>Conjunto Lacoste</h4>
+            <span class="gallery-price">Consultar preço</span>
+          </div>
+        </a>
+        <a href="produto.html?id=02" class="gallery-item reveal" style="--d: 0.1s">
+          <div class="gallery-img">
+            <img src="fotos/02.png" alt="Conjunto Lacoste Preto e Verde" loading="lazy" />
+            <div class="gallery-hover"><span>Ver detalhes →</span></div>
+          </div>
+          <div class="gallery-info">
+            <span class="cat-badge">Esporte</span>
+            <h4>Conjunto Lacoste Premium</h4>
+            <span class="gallery-price">Consultar preço</span>
+          </div>
+        </a>
+        <a href="produto.html?id=03" class="gallery-item reveal" style="--d: 0.15s">
+          <div class="gallery-img">
+            <img src="fotos/03.png" alt="Conjunto Lacoste Preto e Azul" loading="lazy" />
+            <div class="gallery-hover"><span>Ver detalhes →</span></div>
+          </div>
+          <div class="gallery-info">
+            <span class="cat-badge">Casual</span>
+            <h4>Conjunto Lacoste All Black</h4>
+            <span class="gallery-price">Consultar preço</span>
+          </div>
+        </a>
+        <a href="produto.html?id=04" class="gallery-item reveal" style="--d: 0.2s">
+          <div class="gallery-img">
+            <img src="fotos/04.png" alt="Camisa e bermuda casual" loading="lazy" />
+            <div class="gallery-hover"><span>Ver detalhes →</span></div>
+          </div>
+          <div class="gallery-info">
+            <span class="cat-badge">Casual</span>
+            <h4>Look Verão Casual</h4>
+            <span class="gallery-price">Consultar preço</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DIFERENCIAIS ========== -->
+  <section id="diferenciais">
+    <div class="container">
+      <div class="dif-grid">
+        <div class="dif-item reveal">
+          <div class="dif-num">01</div>
+          <h4>Marcas Originais</h4>
+          <p>Trabalhamos somente com produtos originais e certificados. Sem réplica, sem surpresa — qualidade garantida em cada peça.</p>
+        </div>
+        <div class="dif-item reveal">
+          <div class="dif-num">02</div>
+          <h4>Tamanhos P ao GG</h4>
+          <p>Variedade real de tamanhos para atender qualquer biótipo com o mesmo estilo e conforto.</p>
+        </div>
+        <div class="dif-item reveal">
+          <div class="dif-num">03</div>
+          <h4>Atendimento Direto</h4>
+          <p>Você fala com quem realmente conhece cada peça. Sem robô, sem demora — atendimento humano e personalizado.</p>
+        </div>
+        <div class="dif-item reveal">
+          <div class="dif-num">04</div>
+          <h4>Custo-Benefício Real</h4>
+          <p>Marcas premium com preço que cabe no bolso. Elegância acessível — sempre foi o nosso padrão.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOBRE ========== -->
+  <section id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-img reveal">
+          <img src="fotos/02.png" alt="Produto França Multimarcas" loading="lazy" />
+          <div class="sobre-img-badge">+ de 5 anos<br>no mercado</div>
+        </div>
+        <div class="sobre-text reveal">
+          <p class="eyebrow">Quem somos</p>
+          <h2>Moda masculina com <em>identidade</em></h2>
+          <p>A França Multimarcas nasceu para atender o homem que sabe o que quer — e merece encontrar isso com facilidade. Trabalhamos com as melhores marcas do mercado, combinando estilo, conforto e preço justo.</p>
+          <p>Da camisa social ao conjunto esportivo, cada peça é escolhida com critério. Porque aqui, elegância não é luxo — é padrão.</p>
+          <div class="sobre-stats">
+            <div class="stat">
+              <strong>3</strong>
+              <span>Linhas</span>
+            </div>
+            <div class="stat">
+              <strong>876+</strong>
+              <span>Seguidores</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Qualidade</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTATO ========== -->
+  <section id="contato">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="reveal">Onde <em>estamos</em></h2>
+        <p class="reveal">Venha nos visitar. A loja fala por si.</p>
+      </div>
+
+      <div class="contato-grid">
+        <div class="contato-info reveal">
+          <div class="info-block">
+            <div class="info-dot" aria-hidden="true"></div>
+            <div>
+              <h4>Endereço</h4>
+              <p>Rua Topázio, 35<br>São Geraldo · Cariacica/ES</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-dot" aria-hidden="true"></div>
+            <div>
+              <h4>Instagram</h4>
+              <p>@franca.multimarcasofc</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-dot" aria-hidden="true"></div>
+            <div>
+              <h4>Atendimento</h4>
+              <p>Via Direct e WhatsApp</p>
+            </div>
+          </div>
+
+          <div class="contato-btns">
+            <a href="https://maps.google.com/?q=Rua+Top%C3%A1zio,+35,+S%C3%A3o+Geraldo,+Cariacica,+ES" target="_blank" rel="noopener" class="btn btn-red">
+              Ver no Mapa
+            </a>
+          </div>
+        </div>
+
+        <div class="contato-visual reveal">
+          <div class="map-placeholder">
+            <div class="map-pin" aria-hidden="true">
+              <svg width="40" height="50" viewBox="0 0 40 50" fill="none">
+                <path d="M20 0C9 0 0 9 0 20c0 15 20 30 20 30s20-15 20-30C40 9 31 0 20 0z" fill="#C0392B"/>
+                <circle cx="20" cy="20" r="8" fill="#fff"/>
+              </svg>
+            </div>
+            <p>Rua Topázio, 35</p>
+            <p>São Geraldo · Cariacica/ES</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="nav-logo footer-logo" aria-label="França Multimarcas">
+          <span class="logo-a">FRANÇA</span>
+          <span class="logo-b">MULTIMARCAS</span>
+        </a>
+        <p class="footer-tagline">A elegância começa na escolha.</p>
+        <nav class="footer-nav" aria-label="Rodapé">
+          <a href="#colecao">Coleção</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 França Multimarcas · Todos os direitos reservados</p>
+        <p>Cariacica · Espírito Santo</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
